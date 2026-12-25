@@ -147,4 +147,4 @@ Hoang Nam ([@vannamhh](https://github.com/vannamhh))
 
 ## License
 
-No license has been chosen yet. Until one is added, the code is public to read, but no permission to reuse it is granted.
+MIT. See [LICENSE](LICENSE).
