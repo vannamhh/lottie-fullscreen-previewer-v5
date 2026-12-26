@@ -47,6 +47,8 @@ function copyPreviewHtml(outDir: string): Plugin {
 const OUT_DIR = path.resolve(__dirname, 'dist-quicklook');
 
 export default defineConfig({
+  // public/ only holds the app's samples; the extension never loads them.
+  publicDir: false,
   plugins: [inlineDotLottieWasm(), copyPreviewHtml(OUT_DIR)],
   build: {
     outDir: OUT_DIR,
