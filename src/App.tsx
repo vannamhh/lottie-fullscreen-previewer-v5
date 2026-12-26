@@ -116,7 +116,7 @@ export const App: React.FC = () => {
         if (hasUserFileRef.current) return;
         const meta = parseLottieJsonObject(
           json,
-          'Success_Celebration.json',
+          `${SAMPLE_LOTTIES[0].title}.json`,
           JSON.stringify(json).length,
           'json'
         );

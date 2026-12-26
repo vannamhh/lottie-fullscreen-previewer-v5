@@ -10,6 +10,7 @@ The interface is partly in English and partly in Vietnamese.
 
 - Drag and drop, file picker or URL. Accepts `.lottie`, Lottie `.json` and zipped dotLottie files.
 - Recent files list, stored in the browser or app.
+- Three built-in samples that work offline. They were made for this project and are covered by its license.
 - Desktop app: opens `.lottie` files from Finder or Explorer. On macOS it is also listed under **Open With** for `.json`.
 
 **Play and view**
@@ -100,7 +101,6 @@ Open a file, then use the control bar or these shortcuts:
 
 ### Known limitations
 
-- Some built-in samples, including the one loaded at startup, no longer load because their remote files are unavailable. Open your own file instead.
 - In the macOS app, downloads do not work because its webview ignores browser download links. Use the web version to save converted files and captured frames.
 - A `.lottie` file cannot be optimized or converted back to JSON.
 - Desktop builds are not notarized or signed with a developer certificate, so macOS and Windows warn about them on other computers.
@@ -128,6 +128,7 @@ pluginkit -m -i com.hoangnam.lottie-previewer.quicklook
 
 ```
 src/          React app, shared by the web and desktop versions
+public/       Built-in sample animations
 src-tauri/    Tauri 2 shell: receives files from the system and passes them to the app
 quicklook/    Quick Look extension for macOS (Swift and a small web page)
 scripts/      macOS post-build steps and document icon
@@ -136,6 +137,10 @@ scripts/      macOS post-build steps and document icon
 Animations are rendered with [dotlottie-web](https://github.com/LottieFiles/dotlottie-web) by LottieFiles.
 
 ## Changelog
+
+### Unreleased
+
+- The app opens with a built-in animation that works offline. The previous samples were loaded from remote files that are no longer available.
 
 ### 1.0.0
 
